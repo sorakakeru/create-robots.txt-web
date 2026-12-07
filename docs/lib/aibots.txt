@@ -244,6 +244,9 @@ Disallow: /
 User-agent: FirecrawlAgent
 Disallow: /
 
+User-agent: FreeSerpAIBot
+Disallow: /
+
 User-agent: FriendlyCrawler
 Disallow: /
 
@@ -251,6 +254,9 @@ User-agent: GeistHaus-PageFetcher
 Disallow: /
 
 User-agent: Gemini-Deep-Research
+Disallow: /
+
+User-agent: GeneralRetrievalBot
 Disallow: /
 
 User-agent: Google-Agent
@@ -554,6 +560,12 @@ User-agent: ShapBot
 Disallow: /
 
 User-agent: Sidetrade indexer bot
+Disallow: /
+
+User-agent: Sofya-User
+Disallow: /
+
+User-agent: SofyaBot
 Disallow: /
 
 User-agent: Spider
