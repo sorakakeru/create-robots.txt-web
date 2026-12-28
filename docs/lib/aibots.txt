@@ -127,6 +127,9 @@ Disallow: /
 User-agent: ChatGPT-User
 Disallow: /
 
+User-agent: ClarityBot
+Disallow: /
+
 User-agent: Claude-Agent
 Disallow: /
 
@@ -541,6 +544,9 @@ Disallow: /
 User-agent: SBIntuitionsBot
 Disallow: /
 
+User-agent: Scout
+Disallow: /
+
 User-agent: Scrapy
 Disallow: /
 
@@ -569,6 +575,9 @@ User-agent: SofyaBot
 Disallow: /
 
 User-agent: Spider
+Disallow: /
+
+User-agent: SunriseTranscriptionReach
 Disallow: /
 
 User-agent: TavilyBot
